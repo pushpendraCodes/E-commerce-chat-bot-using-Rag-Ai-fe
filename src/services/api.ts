@@ -2,7 +2,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "http://localhost:7000", // direct backend URL
+  baseURL: "https://e-commerce-chat-bot-using-rag-ai-be.onrender.com", // direct backend URL
 });
 
 export interface Product {
